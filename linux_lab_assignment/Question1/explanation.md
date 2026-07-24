@@ -76,3 +76,5 @@ hashes.
   stops at the first hit for efficiency once a duplicate is confirmed.
 - **`$?`**: Captures the exit status of the preceding `cp` command to confirm the
   backup actually succeeded before incrementing the backup counter.
+
+

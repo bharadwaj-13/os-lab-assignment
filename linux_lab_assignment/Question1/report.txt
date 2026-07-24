@@ -1,0 +1,9 @@
+Duplicate Submission Report - Fri Jul 24 22:01:42 IST 2026
+----------------------------------------
+DUPLICATE: './submissions/bob_hw1.py' is identical to './submissions/alice_hw1.py'
+DUPLICATE: './submissions/dave_hw1.py' is identical to './submissions/alice_hw1.py'
+----------------------------------------
+Total files processed : 5
+Duplicate files found  : 2
+Files backed up        : 3
+Errors encountered      :        0
